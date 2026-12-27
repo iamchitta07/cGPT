@@ -1,0 +1,455 @@
+{
+    "project": "cGPT",
+    "evaluation_date": "2026-12-27T10:34:52.352139+00:00",
+    "dataset_size": 5,
+    "methods": [
+        "dense",
+        "sparse",
+        "hybrid",
+        "reranked"
+    ],
+    "k_values": [
+        5,
+        10,
+        20
+    ],
+    "overall_metrics": [
+        {
+            "method": "dense",
+            "k": 5,
+            "precision": 0.36,
+            "recall": 0.765,
+            "mrr": 0.9,
+            "ndcg": 0.7940179917690148
+        },
+        {
+            "method": "dense",
+            "k": 10,
+            "precision": 0.2,
+            "recall": 0.79,
+            "mrr": 0.9,
+            "ndcg": 0.761196237205348
+        },
+        {
+            "method": "dense",
+            "k": 20,
+            "precision": 0.11000000000000001,
+            "recall": 0.8150000000000001,
+            "mrr": 0.9,
+            "ndcg": 0.7748671910397059
+        },
+        {
+            "method": "hybrid",
+            "k": 5,
+            "precision": 0.24,
+            "recall": 0.515,
+            "mrr": 0.8,
+            "ndcg": 0.6123773555837136
+        },
+        {
+            "method": "hybrid",
+            "k": 10,
+            "precision": 0.14,
+            "recall": 0.54,
+            "mrr": 0.8,
+            "ndcg": 0.5902560349987815
+        },
+        {
+            "method": "hybrid",
+            "k": 20,
+            "precision": 0.1,
+            "recall": 0.79,
+            "mrr": 0.8117647058823529,
+            "ndcg": 0.6642659960181572
+        },
+        {
+            "method": "reranked",
+            "k": 5,
+            "precision": 0.36,
+            "recall": 0.765,
+            "mrr": 0.9,
+            "ndcg": 0.8427972529469056
+        },
+        {
+            "method": "reranked",
+            "k": 10,
+            "precision": 0.22000000000000003,
+            "recall": 0.8150000000000001,
+            "mrr": 0.9,
+            "ndcg": 0.8268383452344159
+        },
+        {
+            "method": "reranked",
+            "k": 20,
+            "precision": 0.11000000000000001,
+            "recall": 0.8150000000000001,
+            "mrr": 0.9,
+            "ndcg": 0.8268383452344159
+        },
+        {
+            "method": "sparse",
+            "k": 5,
+            "precision": 0.0,
+            "recall": 0.0,
+            "mrr": 0.0,
+            "ndcg": 0.0
+        },
+        {
+            "method": "sparse",
+            "k": 10,
+            "precision": 0.02,
+            "recall": 0.025,
+            "mrr": 0.025,
+            "ndcg": 0.015958907712489638
+        },
+        {
+            "method": "sparse",
+            "k": 20,
+            "precision": 0.03,
+            "recall": 0.075,
+            "mrr": 0.025,
+            "ndcg": 0.042916918201442826
+        }
+    ],
+    "category_metrics": [
+        {
+            "category": "course_information",
+            "method": "dense",
+            "k": 5,
+            "precision": 0.20000000000000004,
+            "recall": 0.7333333333333334,
+            "mrr": 0.8333333333333334,
+            "ndcg": 0.6566966529483579
+        },
+        {
+            "category": "course_information",
+            "method": "dense",
+            "k": 10,
+            "precision": 0.10000000000000002,
+            "recall": 0.7333333333333334,
+            "mrr": 0.8333333333333334,
+            "ndcg": 0.6566966529483579
+        },
+        {
+            "category": "course_information",
+            "method": "dense",
+            "k": 20,
+            "precision": 0.05000000000000001,
+            "recall": 0.7333333333333334,
+            "mrr": 0.8333333333333334,
+            "ndcg": 0.6566966529483579
+        },
+        {
+            "category": "course_information",
+            "method": "hybrid",
+            "k": 5,
+            "precision": 0.13333333333333333,
+            "recall": 0.39999999999999997,
+            "mrr": 0.6666666666666666,
+            "ndcg": 0.44638673509120536
+        },
+        {
+            "category": "course_information",
+            "method": "hybrid",
+            "k": 10,
+            "precision": 0.06666666666666667,
+            "recall": 0.39999999999999997,
+            "mrr": 0.6666666666666666,
+            "ndcg": 0.44638673509120536
+        },
+        {
+            "category": "course_information",
+            "method": "hybrid",
+            "k": 20,
+            "precision": 0.05000000000000001,
+            "recall": 0.7333333333333334,
+            "mrr": 0.6862745098039215,
+            "ndcg": 0.5263242239472492
+        },
+        {
+            "category": "course_information",
+            "method": "reranked",
+            "k": 5,
+            "precision": 0.20000000000000004,
+            "recall": 0.7333333333333334,
+            "mrr": 0.8333333333333334,
+            "ndcg": 0.7379954215781758
+        },
+        {
+            "category": "course_information",
+            "method": "reranked",
+            "k": 10,
+            "precision": 0.10000000000000002,
+            "recall": 0.7333333333333334,
+            "mrr": 0.8333333333333334,
+            "ndcg": 0.7379954215781758
+        },
+        {
+            "category": "course_information",
+            "method": "reranked",
+            "k": 20,
+            "precision": 0.05000000000000001,
+            "recall": 0.7333333333333334,
+            "mrr": 0.8333333333333334,
+            "ndcg": 0.7379954215781758
+        },
+        {
+            "category": "course_information",
+            "method": "sparse",
+            "k": 5,
+            "precision": 0.0,
+            "recall": 0.0,
+            "mrr": 0.0,
+            "ndcg": 0.0
+        },
+        {
+            "category": "course_information",
+            "method": "sparse",
+            "k": 10,
+            "precision": 0.0,
+            "recall": 0.0,
+            "mrr": 0.0,
+            "ndcg": 0.0
+        },
+        {
+            "category": "course_information",
+            "method": "sparse",
+            "k": 20,
+            "precision": 0.0,
+            "recall": 0.0,
+            "mrr": 0.0,
+            "ndcg": 0.0
+        },
+        {
+            "category": "reference_books",
+            "method": "dense",
+            "k": 5,
+            "precision": 0.2,
+            "recall": 1.0,
+            "mrr": 1.0,
+            "ndcg": 1.0
+        },
+        {
+            "category": "reference_books",
+            "method": "dense",
+            "k": 10,
+            "precision": 0.1,
+            "recall": 1.0,
+            "mrr": 1.0,
+            "ndcg": 1.0
+        },
+        {
+            "category": "reference_books",
+            "method": "dense",
+            "k": 20,
+            "precision": 0.05,
+            "recall": 1.0,
+            "mrr": 1.0,
+            "ndcg": 1.0
+        },
+        {
+            "category": "reference_books",
+            "method": "hybrid",
+            "k": 5,
+            "precision": 0.2,
+            "recall": 1.0,
+            "mrr": 1.0,
+            "ndcg": 1.0
+        },
+        {
+            "category": "reference_books",
+            "method": "hybrid",
+            "k": 10,
+            "precision": 0.1,
+            "recall": 1.0,
+            "mrr": 1.0,
+            "ndcg": 1.0
+        },
+        {
+            "category": "reference_books",
+            "method": "hybrid",
+            "k": 20,
+            "precision": 0.05,
+            "recall": 1.0,
+            "mrr": 1.0,
+            "ndcg": 1.0
+        },
+        {
+            "category": "reference_books",
+            "method": "reranked",
+            "k": 5,
+            "precision": 0.2,
+            "recall": 1.0,
+            "mrr": 1.0,
+            "ndcg": 1.0
+        },
+        {
+            "category": "reference_books",
+            "method": "reranked",
+            "k": 10,
+            "precision": 0.1,
+            "recall": 1.0,
+            "mrr": 1.0,
+            "ndcg": 1.0
+        },
+        {
+            "category": "reference_books",
+            "method": "reranked",
+            "k": 20,
+            "precision": 0.05,
+            "recall": 1.0,
+            "mrr": 1.0,
+            "ndcg": 1.0
+        },
+        {
+            "category": "reference_books",
+            "method": "sparse",
+            "k": 5,
+            "precision": 0.0,
+            "recall": 0.0,
+            "mrr": 0.0,
+            "ndcg": 0.0
+        },
+        {
+            "category": "reference_books",
+            "method": "sparse",
+            "k": 10,
+            "precision": 0.0,
+            "recall": 0.0,
+            "mrr": 0.0,
+            "ndcg": 0.0
+        },
+        {
+            "category": "reference_books",
+            "method": "sparse",
+            "k": 20,
+            "precision": 0.0,
+            "recall": 0.0,
+            "mrr": 0.0,
+            "ndcg": 0.0
+        },
+        {
+            "category": "unit_information",
+            "method": "dense",
+            "k": 5,
+            "precision": 1.0,
+            "recall": 0.625,
+            "mrr": 1.0,
+            "ndcg": 1.0
+        },
+        {
+            "category": "unit_information",
+            "method": "dense",
+            "k": 10,
+            "precision": 0.6,
+            "recall": 0.75,
+            "mrr": 1.0,
+            "ndcg": 0.8358912271816661
+        },
+        {
+            "category": "unit_information",
+            "method": "dense",
+            "k": 20,
+            "precision": 0.35,
+            "recall": 0.875,
+            "mrr": 1.0,
+            "ndcg": 0.9042459963534558
+        },
+        {
+            "category": "unit_information",
+            "method": "hybrid",
+            "k": 5,
+            "precision": 0.6,
+            "recall": 0.375,
+            "mrr": 1.0,
+            "ndcg": 0.7227265726449519
+        },
+        {
+            "category": "unit_information",
+            "method": "hybrid",
+            "k": 10,
+            "precision": 0.4,
+            "recall": 0.5,
+            "mrr": 1.0,
+            "ndcg": 0.612119969720292
+        },
+        {
+            "category": "unit_information",
+            "method": "hybrid",
+            "k": 20,
+            "precision": 0.3,
+            "recall": 0.75,
+            "mrr": 1.0,
+            "ndcg": 0.7423573082490385
+        },
+        {
+            "category": "unit_information",
+            "method": "reranked",
+            "k": 5,
+            "precision": 1.0,
+            "recall": 0.625,
+            "mrr": 1.0,
+            "ndcg": 1.0
+        },
+        {
+            "category": "unit_information",
+            "method": "reranked",
+            "k": 10,
+            "precision": 0.7,
+            "recall": 0.875,
+            "mrr": 1.0,
+            "ndcg": 0.9202054614375518
+        },
+        {
+            "category": "unit_information",
+            "method": "reranked",
+            "k": 20,
+            "precision": 0.35,
+            "recall": 0.875,
+            "mrr": 1.0,
+            "ndcg": 0.9202054614375518
+        },
+        {
+            "category": "unit_information",
+            "method": "sparse",
+            "k": 5,
+            "precision": 0.0,
+            "recall": 0.0,
+            "mrr": 0.0,
+            "ndcg": 0.0
+        },
+        {
+            "category": "unit_information",
+            "method": "sparse",
+            "k": 10,
+            "precision": 0.1,
+            "recall": 0.125,
+            "mrr": 0.125,
+            "ndcg": 0.07979453856244818
+        },
+        {
+            "category": "unit_information",
+            "method": "sparse",
+            "k": 20,
+            "precision": 0.15,
+            "recall": 0.375,
+            "mrr": 0.125,
+            "ndcg": 0.21458459100721414
+        }
+    ],
+    "latency_seconds": {
+        "dense": 2.2023009001277387,
+        "sparse": 0.003499399870634079,
+        "hybrid": 2.182275100145489,
+        "reranked": 9.819581600138918
+    },
+    "configuration": {
+        "embedding_model": "bge-m3:latest",
+        "vector_database": "Qdrant",
+        "sparse_algorithm": "BM25",
+        "fusion_algorithm": "RRF",
+        "rrf_k": 60,
+        "reranker": "BAAI/bge-reranker-v2-m3",
+        "candidate_depth": 30
+    }
+}

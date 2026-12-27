@@ -87,7 +87,12 @@ def request_reranker_scores(
     json={"query": query, "texts": documents, "raw_scores": raw_scores},
     timeout=float(timeout),
   )
+  if not response.ok:
+    print("Reranker API Status:", response.status_code)
+    print("Reranker API Response:", response.text)
+
   response.raise_for_status()
+
   payload = response.json()
 
   if not isinstance(payload, list):

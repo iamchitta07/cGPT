@@ -1,6 +1,8 @@
 evaluation_dataset = [
   {
     "query": "What are topics covered in Embedded System?",
+    "department": "Department of Computer Science and Engineering",
+    "category": "unit_information",
 
     "relevant_chunk_ids": {
       "de22e927-e812-5e3b-bda0-cc52c9bf47b3",
@@ -15,6 +17,8 @@ evaluation_dataset = [
   },
   {
     "query": "What is the total credits of Engineering Mechanics?",
+    "department": "Department of Computer Science and Engineering",
+    "category": "course_information",
     
     "relevant_chunk_ids": {
       "7d5bc0c7-c0b0-5ced-8935-0321f6891f5c"
@@ -22,6 +26,8 @@ evaluation_dataset = [
   },
   {
     "query": "What are the textbooks referred for Mathematics-II",
+    "department": "Department of Computer Science and Engineering",
+    "category": "reference_books",
 
     "relevant_chunk_ids": {
       "0b4292f9-10a9-554a-98cc-3804f8f6eaaf"
@@ -29,6 +35,8 @@ evaluation_dataset = [
   },
   {
     "query": "Which are the subjects covered in semester 3?",
+    "department": "Department of Computer Science and Engineering",
+    "category": "course_information",
 
     "relevant_chunk_ids": {
       "891e1a6b-5491-549f-b36b-649e42231e39",
@@ -41,6 +49,8 @@ evaluation_dataset = [
   },
   {
     "query": "In which semester I wll be having Artificial Intelligence and Machine Learning course?",
+    "department": "Department of Computer Science and Engineering",
+    "category": "course_information",
 
     "relevant_chunk_ids": {
       "26e49163-2e2f-503d-ba49-009ad0b8c5c7"
